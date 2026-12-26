@@ -5,9 +5,10 @@
 
 <div align="center">
 
-<a href="https://sarthak-portfolio-website-nine.vercel.app/">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:0f172a,100:0c4a6e&height=180&section=header&text=Sarthak%20Sethi&fontSize=42&fontColor=e2e8f0&fontAlignY=38&desc=B.Tech%20CSE%20at%20IIIT%20Vadodara%20%7C%20AI%20%26%20Software%20Developer&descSize=16&descAlignY=60" alt="Sarthak Sethi — Portfolio Header" />
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:0f172a,100:0c4a6e&height=100&section=header" alt="Header wave" />
+
+<h1>Sarthak Sethi</h1>
+<p><samp>B.Tech CSE @ <b>IIIT Vadodara</b> &nbsp;|&nbsp; AI &amp; Software Developer</samp></p>
 
 <p>
   <a href="https://sarthak-portfolio-website-nine.vercel.app/">
