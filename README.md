@@ -6,7 +6,7 @@
 <div align="center">
 
 <a href="https://sarthak-portfolio-website-nine.vercel.app/">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:0f172a,100:0c4a6e&height=175&section=header&text=Sarthak%20Sethi&fontSize=44&fontColor=e2e8f0&fontAlignY=38&desc=B.Tech%20CSE%20%40%20IIIT%20Vadodara%20%C2%B7%20AI%20%26%20Software%20Developer&descSize=16&descAlignY=60&descColor=38bdf8&animation=fadeIn" alt="Sarthak Sethi — Portfolio Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:0f172a,100:0c4a6e&height=180&section=header&text=Sarthak%20Sethi&fontSize=42&fontColor=e2e8f0&fontAlignY=38&desc=B.Tech%20CSE%20at%20IIIT%20Vadodara%20%7C%20AI%20%26%20Software%20Developer&descSize=16&descAlignY=60" alt="Sarthak Sethi — Portfolio Header" />
 </a>
 
 <p>
@@ -25,7 +25,7 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Sarthak-SethiNsd&style=flat-square&labelColor=0f172a&color=0284c7&label=VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Sarthak-SethiNsd&style=flat-square&color=0284c7&label=VIEWS" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/Sarthak-SethiNsd?style=flat-square&labelColor=0f172a&color=0284c7&label=FOLLOWERS" alt="Followers" />
   <img src="https://img.shields.io/badge/LOCATION-Gandhinagar%2C%20India-0f172a?style=flat-square&labelColor=0f172a&color=0284c7" alt="Location" />
 </p>
