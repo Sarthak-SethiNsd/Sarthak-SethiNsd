@@ -25,12 +25,6 @@
   </a>
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Sarthak-SethiNsd&style=flat-square&color=0284c7&label=VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Sarthak-SethiNsd?style=flat-square&labelColor=0f172a&color=0284c7&label=FOLLOWERS" alt="Followers" />
-  <img src="https://img.shields.io/badge/LOCATION-Gandhinagar%2C%20India-0f172a?style=flat-square&labelColor=0f172a&color=0284c7" alt="Location" />
-</p>
-
 </div>
 
 ---
