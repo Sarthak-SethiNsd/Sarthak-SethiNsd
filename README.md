@@ -1,144 +1,190 @@
 <!-- ============================================================= -->
-<!--  Sarthak Sethi · GitHub profile README                        -->
-<!--  Theme: tokyonight · cohesive dark palette throughout          -->
+<!--  Sarthak Sethi · GitHub Profile README                        -->
+<!--  Design: Minimalist Build-Log · Deep Slate & Electric Cyan    -->
 <!-- ============================================================= -->
 
 <div align="center">
 
 <a href="https://sarthak-portfolio-website-nine.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&pause=1000&color=7AA2F7&center=true&vCenter=true&width=820&height=70&lines=Hi%2C+I'm+Sarthak+Sethi+%F0%9F%91%8B;B.Tech+CSE+%40+IIIT+Vadodara;AI%2C+ML+%26+Software+Engineering" alt="Sarthak Sethi — B.Tech CSE at IIIT Vadodara, AI & Software Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:0f172a,100:0c4a6e&height=175&section=header&text=Sarthak%20Sethi&fontSize=44&fontColor=e2e8f0&fontAlignY=38&desc=B.Tech%20CSE%20%40%20IIIT%20Vadodara%20%C2%B7%20AI%20%26%20Software%20Developer&descSize=16&descAlignY=60&descColor=38bdf8&animation=fadeIn" alt="Sarthak Sethi — Portfolio Header" />
 </a>
 
 <p>
-  <samp>B.Tech CSE @ <b>IIIT Vadodara</b> (2025–2029) &nbsp;·&nbsp; AI &amp; Software Developer &nbsp;·&nbsp; Gandhinagar, India</samp>
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/sarthak-sethi-849848381/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="https://sarthak-portfolio-website-nine.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-1A1B27?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/sarthak-sethi-849848381/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
   </a>
   <a href="mailto:sarthaksethi31@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
   </a>
   <a href="https://www.instagram.com/sarthak_sethi2409/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-0f172a?style=for-the-badge&logo=instagram&logoColor=38bdf8" alt="Instagram" />
   </a>
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Sarthak-SethiNsd&style=flat-square&color=7aa2f7&label=Profile+views" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Sarthak-SethiNsd?style=flat-square&color=7aa2f7&label=Followers" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=Sarthak-SethiNsd&style=flat-square&labelColor=0f172a&color=0284c7&label=VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Sarthak-SethiNsd?style=flat-square&labelColor=0f172a&color=0284c7&label=FOLLOWERS" alt="Followers" />
+  <img src="https://img.shields.io/badge/LOCATION-Gandhinagar%2C%20India-0f172a?style=flat-square&labelColor=0f172a&color=0284c7" alt="Location" />
 </p>
 
 </div>
 
 ---
 
-### &nbsp;🧭&nbsp; About
+### `01 //` About
 
-I am a B.Tech Computer Science and Engineering student at **IIIT Vadodara** with a strong interest in **Artificial Intelligence, Machine Learning, and Software Engineering**. I enjoy learning new technologies, solving problems through code, and building projects that help me grow as a developer.
+<table>
+<tr>
+<td width="54%" valign="top">
 
-```text
-input    a real-world problem or new concept
-process  DSA in Java  ×  AI & ML foundations  ×  hands-on building
-output   practical software projects & stronger engineering skills
+I'm a **B.Tech Computer Science & Engineering** student at **IIIT Vadodara** with a strong interest in **Artificial Intelligence, Machine Learning, and Software Engineering**.
+
+I enjoy learning new technologies, solving problems through code, and building practical projects that sharpen my engineering skills.
+
+**Right now**
+- Learning **Data Structures & Algorithms in Java**
+- Exploring **Generative AI**, **LLMs**, and **Prompt Engineering**
+- Completing technical courses & shipping web/AI builds
+- Preparing for **software engineering internships**
+
+</td>
+<td width="46%" valign="top">
+
+```json
+{
+  "name": "Sarthak Sethi",
+  "degree": "B.Tech CSE · IIIT Vadodara",
+  "batch": "2025–2029",
+  "focus": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Software Engineering"
+  ],
+  "goal": "Software Engineering Internships"
+}
 ```
 
-### &nbsp;🚀&nbsp; Currently
-
-- 🧠 &nbsp;Learning **Data Structures and Algorithms in Java** and sharpening competitive programming skills
-- 🔭 &nbsp;Exploring **Generative AI** concepts, **Large Language Models (LLMs)**, and **Prompt Engineering**
-- 🛠️ &nbsp;Completing technical courses and building practical web and AI projects
-- 🎯 &nbsp;Preparing for **software engineering internships** and future opportunities in the industry
+</td>
+</tr>
+</table>
 
 ---
 
-### &nbsp;🛠️&nbsp; Tech stack
+### `02 //` Tech Stack
 
-<div align="center">
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-
-**Frontend & Web**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![CSS Modules](https://img.shields.io/badge/CSS_Modules-1572B6?style=flat-square&logo=css3&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-
-**AI & Core CS**
-
-![Generative AI](https://img.shields.io/badge/Generative_AI-7AA2F7?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-1A1B27?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-BB9AF7?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-3776AB?style=flat-square)
-![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-24292E?style=flat-square)
-
-**Data, APIs & Tooling**
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Zustand](https://img.shields.io/badge/Zustand-433E38?style=flat-square)
-![MediaPipe](https://img.shields.io/badge/Google_MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-</div>
+| Layer | Technologies |
+|:--|:--|
+| **Languages** | ![Java](https://img.shields.io/badge/Java-0f172a?style=flat-square&logo=openjdk&logoColor=f89820) ![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=38bdf8) ![HTML](https://img.shields.io/badge/HTML-0f172a?style=flat-square&logo=html5&logoColor=e34f26) |
+| **Web & UI** | ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=ffffff) ![React](https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61dafb) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=38bdf8) ![CSS Modules](https://img.shields.io/badge/CSS_Modules-0f172a?style=flat-square&logo=css3&logoColor=38bdf8) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-0f172a?style=flat-square&logo=shadcnui&logoColor=ffffff) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0f172a?style=flat-square&logo=framer&logoColor=38bdf8) |
+| **AI & Core CS** | ![Generative AI](https://img.shields.io/badge/Generative_AI-0f172a?style=flat-square&color=0c4a6e) ![LLMs](https://img.shields.io/badge/LLMs-0f172a?style=flat-square&color=0c4a6e) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0f172a?style=flat-square&color=0c4a6e) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-0f172a?style=flat-square&color=0c4a6e) ![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-0f172a?style=flat-square&color=0c4a6e) |
+| **Data & Tooling** | ![Firebase](https://img.shields.io/badge/Firebase-0f172a?style=flat-square&logo=firebase&logoColor=ffca28) ![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-0f172a?style=flat-square&logo=firebase&logoColor=ffca28) ![Zustand](https://img.shields.io/badge/Zustand-0f172a?style=flat-square&color=1e293b) ![Google MediaPipe](https://img.shields.io/badge/MediaPipe-0f172a?style=flat-square&logo=google&logoColor=38bdf8) ![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=f05032) ![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=ffffff) |
 
 ---
 
-### &nbsp;📊&nbsp; GitHub in numbers
+### `03 //` Selected Builds
 
-<div align="center">
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<img height="165" src="https://github-readme-stats-one-bice.vercel.app/api?username=Sarthak-SethiNsd&show_icons=true&hide_border=true&theme=tokyonight&icon_color=7aa2f7&title_color=7aa2f7" alt="GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=Sarthak-SethiNsd&hide_border=true&theme=tokyonight&ring=7aa2f7&fire=7aa2f7&currStreakLabel=7aa2f7" alt="GitHub streak" />
+**`01` · FLOW.AI**
+<br><sub><code>V1 · July 2026</code></sub>
 
-</div>
+Interactive virtual yoga coach with animated step-by-step guidance, voice feedback, and privacy-first browser-based MediaPipe posture analysis.
+
+<br>
+
+<sub>`Next.js 16` `React 19` `MediaPipe` `Web Speech`</sub>
+
+<br><br>
+<a href="https://flow-ai-gray.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0284c7?style=flat-square" alt="Live Demo" /></a>
+<a href="https://github.com/Sarthak-SethiNsd/FLOW.AI"><img src="https://img.shields.io/badge/Source-0f172a?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
+
+</td>
+<td width="33%" valign="top">
+
+**`02` · Plan Well**
+<br><sub><code>V2 · July 2026</code></sub>
+
+Personalized 7-day Indian meal planner with state-based meals, optional protein supplement adjustment, Google Sign-In, and PDF reports.
+
+<br>
+
+<sub>`Next.js` `React` `Firebase` `jsPDF`</sub>
+
+<br><br>
+<a href="https://plan-well.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0284c7?style=flat-square" alt="Live Demo" /></a>
+<a href="https://github.com/Sarthak-SethiNsd/plan-well"><img src="https://img.shields.io/badge/Source-0f172a?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
+
+</td>
+<td width="33%" valign="top">
+
+**`03` · India Tourism Discovery**
+<br><sub><code>V1 · August 2026</code></sub>
+
+Responsive destination explorer across India with state/district filters, 3-place comparison, Mappls routing, and Open-Meteo weather.
+
+<br>
+
+<sub>`Next.js 15` `Tailwind` `Zustand` `Mappls`</sub>
+
+<br><br>
+<a href="https://tourism-project-rose-eta.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0284c7?style=flat-square" alt="Live Demo" /></a>
+<a href="https://github.com/Sarthak-SethiNsd/Tourism-Project"><img src="https://img.shields.io/badge/Source-0f172a?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-### &nbsp;🧱&nbsp; Selected projects
-
-| Project | What it builds | Links |
-|:--|:--|:--|
-| [**FLOW.AI**](https://github.com/Sarthak-SethiNsd/FLOW.AI) | Interactive virtual yoga coach with animated guidance, voice feedback, and privacy-first browser-based MediaPipe posture analysis | [Live](https://flow-ai-gray.vercel.app/) · [Details](https://sarthak-portfolio-website-nine.vercel.app/projects/flow_ai) |
-| [**Plan Well**](https://github.com/Sarthak-SethiNsd/plan-well) | Personalized 7-day Indian meal planner with state-based meals, optional protein supplement adjustment, Google Sign-In, and PDF export | [Live](https://plan-well.vercel.app/) · [Details](https://sarthak-portfolio-website-nine.vercel.app/projects/planwell) |
-| [**India Tourism Discovery**](https://github.com/Sarthak-SethiNsd/Tourism-Project) | Responsive destination explorer across India with state/district filters, 3-place comparison, Mappls routing, and Open-Meteo weather | [Live](https://tourism-project-rose-eta.vercel.app/) · [Details](https://sarthak-portfolio-website-nine.vercel.app/projects/tourism) |
-
-### &nbsp;🎓&nbsp; Education & certifications
-
-**B.Tech in Computer Science & Engineering** — IIIT Vadodara (`2025–2029`)
-
-- [**Generative AI with Large Language Models**](https://coursera.org/verify/30O5P1C1Z5BQ) — DeepLearning.AI & AWS · Coursera *(Jul 2026)*
-- [**Generative AI for Everyone**](https://www.coursera.org/account/accomplishments/verify/62FGCBFUC94T) — DeepLearning.AI · Coursera *(Jun 2026)*
-- [**Prompt Engineering for ChatGPT**](https://www.coursera.org/account/accomplishments/verify/ALCHZSOSPJOI) — Vanderbilt University · Coursera *(May 2026)*
-- [**Mathematics for Machine Learning and Data Science**](https://www.coursera.org/account/accomplishments/specialization/CG5T9FWOBOGH) — DeepLearning.AI · Coursera *(May 2026)*
-
-### &nbsp;🧮&nbsp; Competitive programming
+### `04 //` Competitive Programming
 
 <p>
-  <a href="https://leetcode.com/u/0KVODnQEQ7"><code>LeetCode 1425 · 243 solved</code></a> &nbsp;·&nbsp;
-  <a href="https://codeforces.com/profile/Sarthak_Devil"><code>Codeforces Newbie (927 / max 998) · 125 solved</code></a> &nbsp;·&nbsp;
-  <a href="https://www.codechef.com/users/sarthak24sethi"><code>CodeChef 2★ (1418 / max 1438) · 58 solved</code></a> &nbsp;·&nbsp;
-  <a href="https://www.geeksforgeeks.org/profile/sarthaksmaoj"><code>GeeksforGeeks 55 solved</code></a>
+  <img src="https://img.shields.io/badge/TOTAL_SOLVED-481-0284c7?style=flat-square&labelColor=0f172a" alt="Total Solved: 481" />
+  <img src="https://img.shields.io/badge/CONTESTS_ATTENDED-35-0284c7?style=flat-square&labelColor=0f172a" alt="Contests: 35" />
 </p>
 
-> **481** total problems solved across **35** contests — strengthening algorithmic thinking and consistency one problem at a time.
+| Platform | Rating / Rank | Solved | Contests | Profile |
+|:--|:--:|:--:|:--:|:--:|
+| **LeetCode** | `1425` | **243** | 7 | [0KVODnQEQ7 ↗](https://leetcode.com/u/0KVODnQEQ7) |
+| **Codeforces** | `Newbie · 927` *(max 998)* | **125** | 14 | [Sarthak_Devil ↗](https://codeforces.com/profile/Sarthak_Devil) |
+| **CodeChef** | `2★ · 1418` *(max 1438)* | **58** | 14 | [sarthak24sethi ↗](https://www.codechef.com/users/sarthak24sethi) |
+| **GeeksforGeeks** | — | **55** | — | [sarthaksmaoj ↗](https://www.geeksforgeeks.org/profile/sarthaksmaoj) |
+
+---
+
+### `05 //` Education & Certifications
+
+> **B.Tech in Computer Science & Engineering** — IIIT Vadodara · `2025–2029`
+
+| Certification | Issuer | Completed | Credential |
+|:--|:--|:--:|:--:|
+| **Generative AI with Large Language Models** | DeepLearning.AI & AWS · Coursera | Jul 2026 | [Verify ↗](https://coursera.org/verify/30O5P1C1Z5BQ) |
+| **Generative AI for Everyone** | DeepLearning.AI · Coursera | Jun 2026 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/62FGCBFUC94T) |
+| **Prompt Engineering for ChatGPT** | Vanderbilt University · Coursera | May 2026 | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/ALCHZSOSPJOI) |
+| **Mathematics for Machine Learning and Data Science** | DeepLearning.AI · Coursera | May 2026 | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/CG5T9FWOBOGH) |
+
+---
+
+### `06 //` GitHub Activity
+
+<div align="center">
+
+<img height="145" src="https://github-readme-stats-one-bice.vercel.app/api?username=Sarthak-SethiNsd&show_icons=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&border_color=1e293b" alt="GitHub stats" />
+<img height="145" src="https://streak-stats.demolab.com?user=Sarthak-SethiNsd&background=0d1117&border=1e293b&stroke=1e293b&ring=38bdf8&fire=38bdf8&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b" alt="GitHub streak" />
+
+</div>
 
 ---
 
 <div align="center">
 
-<samp><b>LEARN THE FUNDAMENTALS · SOLVE REAL PROBLEMS · BUILD &amp; ITERATE</b></samp>
+<sub><samp>BUILT WITH CURIOSITY · DOCUMENTED AS A BUILD LOG · <a href="https://sarthak-portfolio-website-nine.vercel.app/">EXPLORE PORTFOLIO ↗</a></samp></sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0c4a6e,50:0f172a,100:0b1120&height=90&section=footer" alt="Footer wave" />
 
 </div>
