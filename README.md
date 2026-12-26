@@ -37,10 +37,6 @@
 
 ### `01 //` About
 
-<table>
-<tr>
-<td width="54%" valign="top">
-
 I'm a **B.Tech Computer Science & Engineering** student at **IIIT Vadodara** with a strong interest in **Artificial Intelligence, Machine Learning, and Software Engineering**.
 
 I enjoy learning new technologies, solving problems through code, and building practical projects that sharpen my engineering skills.
@@ -51,27 +47,6 @@ I enjoy learning new technologies, solving problems through code, and building p
 - Completing technical courses & shipping web/AI builds
 - Preparing for **software engineering internships**
 
-</td>
-<td width="46%" valign="top">
-
-```json
-{
-  "name": "Sarthak Sethi",
-  "degree": "B.Tech CSE · IIIT Vadodara",
-  "batch": "2025–2029",
-  "focus": [
-    "Artificial Intelligence",
-    "Machine Learning",
-    "Software Engineering"
-  ],
-  "goal": "Software Engineering Internships"
-}
-```
-
-</td>
-</tr>
-</table>
-
 ---
 
 ### `02 //` Tech Stack
@@ -79,9 +54,8 @@ I enjoy learning new technologies, solving problems through code, and building p
 | Layer | Technologies |
 |:--|:--|
 | **Languages** | ![Java](https://img.shields.io/badge/Java-0f172a?style=flat-square&logo=openjdk&logoColor=f89820) ![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=38bdf8) ![HTML](https://img.shields.io/badge/HTML-0f172a?style=flat-square&logo=html5&logoColor=e34f26) |
-| **Web & UI** | ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=ffffff) ![React](https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61dafb) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=38bdf8) ![CSS Modules](https://img.shields.io/badge/CSS_Modules-0f172a?style=flat-square&logo=css3&logoColor=38bdf8) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-0f172a?style=flat-square&logo=shadcnui&logoColor=ffffff) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0f172a?style=flat-square&logo=framer&logoColor=38bdf8) |
-| **AI & Core CS** | ![Generative AI](https://img.shields.io/badge/Generative_AI-0f172a?style=flat-square&color=0c4a6e) ![LLMs](https://img.shields.io/badge/LLMs-0f172a?style=flat-square&color=0c4a6e) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0f172a?style=flat-square&color=0c4a6e) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-0f172a?style=flat-square&color=0c4a6e) ![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-0f172a?style=flat-square&color=0c4a6e) |
-| **Data & Tooling** | ![Firebase](https://img.shields.io/badge/Firebase-0f172a?style=flat-square&logo=firebase&logoColor=ffca28) ![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-0f172a?style=flat-square&logo=firebase&logoColor=ffca28) ![Zustand](https://img.shields.io/badge/Zustand-0f172a?style=flat-square&color=1e293b) ![Google MediaPipe](https://img.shields.io/badge/MediaPipe-0f172a?style=flat-square&logo=google&logoColor=38bdf8) ![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=f05032) ![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=ffffff) |
+| **AI & Core CS** | ![Generative AI](https://img.shields.io/badge/Generative_AI-0f172a?style=flat-square&color=0c4a6e) ![LLMs](https://img.shields.io/badge/LLMs-0f172a?style=flat-square&color=0c4a6e) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0f172a?style=flat-square&color=0c4a6e) ![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-0f172a?style=flat-square&color=0c4a6e) |
+| **Data & Tooling** | ![Firebase](https://img.shields.io/badge/Firebase-0f172a?style=flat-square&logo=firebase&logoColor=ffca28) ![Google MediaPipe](https://img.shields.io/badge/MediaPipe-0f172a?style=flat-square&logo=google&logoColor=38bdf8) ![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=f05032) ![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=ffffff) |
 
 ---
 
