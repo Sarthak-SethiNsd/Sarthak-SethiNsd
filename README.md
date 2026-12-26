@@ -35,7 +35,7 @@
 
 ---
 
-### `01 //` About
+## ⚡ About
 
 I'm a **B.Tech Computer Science & Engineering** student at **IIIT Vadodara** with a strong interest in **Artificial Intelligence, Machine Learning, and Software Engineering**.
 
@@ -49,7 +49,7 @@ I enjoy learning new technologies, solving problems through code, and building p
 
 ---
 
-### `02 //` Tech Stack
+## 🧰 Tech Stack
 
 | Layer | Technologies |
 |:--|:--|
@@ -59,14 +59,14 @@ I enjoy learning new technologies, solving problems through code, and building p
 
 ---
 
-### `03 //` Selected Builds
+## 🚀 Selected Builds
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
 **`01` · FLOW.AI**
-<br><sub><code>V1 · July 2026</code></sub>
+<br><sub>`V1 · July 2026`</sub>
 
 Interactive virtual yoga coach with animated step-by-step guidance, voice feedback, and privacy-first browser-based MediaPipe posture analysis.
 
@@ -82,7 +82,7 @@ Interactive virtual yoga coach with animated step-by-step guidance, voice feedba
 <td width="33%" valign="top">
 
 **`02` · Plan Well**
-<br><sub><code>V2 · July 2026</code></sub>
+<br><sub>`V2 · July 2026`</sub>
 
 Personalized 7-day Indian meal planner with state-based meals, optional protein supplement adjustment, Google Sign-In, and PDF reports.
 
@@ -98,7 +98,7 @@ Personalized 7-day Indian meal planner with state-based meals, optional protein 
 <td width="33%" valign="top">
 
 **`03` · India Tourism Discovery**
-<br><sub><code>V1 · August 2026</code></sub>
+<br><sub>`V1 · August 2026`</sub>
 
 Responsive destination explorer across India with state/district filters, 3-place comparison, Mappls routing, and Open-Meteo weather.
 
@@ -116,7 +116,7 @@ Responsive destination explorer across India with state/district filters, 3-plac
 
 ---
 
-### `04 //` Competitive Programming
+## 🏆 Competitive Programming
 
 <p>
   <img src="https://img.shields.io/badge/TOTAL_SOLVED-481-0284c7?style=flat-square&labelColor=0f172a" alt="Total Solved: 481" />
@@ -132,7 +132,7 @@ Responsive destination explorer across India with state/district filters, 3-plac
 
 ---
 
-### `05 //` Education & Certifications
+## 🎓 Education & Certifications
 
 > **B.Tech in Computer Science & Engineering** — IIIT Vadodara · `2025–2029`
 
@@ -145,7 +145,7 @@ Responsive destination explorer across India with state/district filters, 3-plac
 
 ---
 
-### `06 //` GitHub Activity
+## 📈 GitHub Activity
 
 <div align="center">
 
