@@ -114,7 +114,7 @@ Responsive destination explorer across India with state/district filters, 3-plac
 
 <!-- CP-SUMMARY:START -->
 <p>
-  <img src="https://img.shields.io/badge/TOTAL_SOLVED-487-0284c7?style=flat-square&labelColor=0f172a" alt="Total Solved: 487" />
+  <img src="https://img.shields.io/badge/TOTAL_SOLVED-488-0284c7?style=flat-square&labelColor=0f172a" alt="Total Solved: 488" />
   <img src="https://img.shields.io/badge/CONTESTS_ATTENDED-35-0284c7?style=flat-square&labelColor=0f172a" alt="Contests: 35" />
 </p>
 <!-- CP-SUMMARY:END -->
@@ -122,7 +122,7 @@ Responsive destination explorer across India with state/district filters, 3-plac
 <!-- CP-TABLE:START -->
 | Platform | Rating / Rank | Solved | Contests | Profile |
 |:--|:--:|:--:|:--:|:--:|
-| **LeetCode** | `1425` | **247** | 7 | [0KVODnQEQ7 ↗](https://leetcode.com/u/0KVODnQEQ7) |
+| **LeetCode** | `1425` | **248** | 7 | [0KVODnQEQ7 ↗](https://leetcode.com/u/0KVODnQEQ7) |
 | **Codeforces** | `Newbie · 927` *(max 998)* | **125** | 14 | [Sarthak_Devil ↗](https://codeforces.com/profile/Sarthak_Devil) |
 | **CodeChef** | `2★ · 1418` *(max 1438)* | **58** | 14 | [sarthak24sethi ↗](https://www.codechef.com/users/sarthak24sethi) |
 | **GeeksforGeeks** | — | **57** | — | [sarthaksmaoj ↗](https://www.geeksforgeeks.org/profile/sarthaksmaoj) |
